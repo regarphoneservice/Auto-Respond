@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terima Kasih - Regar Phone Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#1D4ED8',
+                        'accent': '#F59E0B',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white p-8 md:p-12 rounded-xl shadow-2xl text-center max-w-lg w-full border-t-8 border-primary">
+        <div class="text-primary mb-6">
+            <svg class="w-20 h-20 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        </div>
+        <h1 class="text-3xl font-extrabold text-secondary mb-3">Mauliate Jala Tarimokasi!</h1>
+        <p class="text-gray-600 mb-6">
+            Terima kasih telah menghubungi Regar Phone Service. Kami telah menerima pesan Anda dan akan segera menghubungi Anda kembali melalui WhatsApp/Telepon untuk konsultasi dan jadwal perbaikan.
+        </p>
+        
+        <!-- Tombol kembali ke Beranda -->
+        <a href="index.html" class="inline-block bg-accent text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:bg-yellow-600 transition duration-300 transform hover:scale-105">
+            Kembali ke Beranda
+        </a>
+
+        <p class="mt-8 text-sm text-gray-400">Anda dapat langsung menghubungi kami di: +62 822-9485-3257</p>
+    </div>
+</body>
+</html>
